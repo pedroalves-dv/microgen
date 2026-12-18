@@ -6,3 +6,6 @@ __pycache__/
 /.next/
 frontend/.next/
 dist/
+
+# Originals kept beside the code, never pushed (synced by Syncthing)
+/_assets/
